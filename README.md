@@ -2,28 +2,21 @@
 
 ![Geist Pixel Plus specimen](images/specimen.png)
 
-Geist Pixel Plus extends [Geist Pixel](https://github.com/vercel/geist-font) with a matching italic. The Regular carries the upstream Geist Pixel design; the Italic is new.
+Geist Pixel Plus is an italic take on [Geist Pixel](https://github.com/vercel/geist-font). It comes in one style, Italic. For an upright pixel face, use the original Geist Pixel.
 
-## Styles
+## Font
 
-| Style   | File                                | Weight | Italic angle |
-|---------|-------------------------------------|--------|--------------|
-| Regular | `fonts/otf/GeistPixelPlus-Regular.otf` | 400    | 0°           |
-| Italic  | `fonts/otf/GeistPixelPlus-Italic.otf`  | 400    | −12°         |
+| Style  | File                                   | Weight | Italic angle |
+|--------|----------------------------------------|--------|--------------|
+| Italic | `fonts/otf/GeistPixelPlus-Italic.otf`  | 400    | −12°         |
 
-Both fonts share one family name, **Geist Pixel Plus**, so apps pair them as Regular and Italic automatically.
+The family name is **Geist Pixel Plus** and the style name is **Italic**.
 
 ## Install
 
-Download the `.otf` files from `fonts/otf/` and open them to install, or use them on the web:
+Download `fonts/otf/GeistPixelPlus-Italic.otf` and open it to install, or use it on the web:
 
 ```css
-@font-face {
-  font-family: "Geist Pixel Plus";
-  src: url("GeistPixelPlus-Regular.otf") format("opentype");
-  font-weight: 400;
-  font-style: normal;
-}
 @font-face {
   font-family: "Geist Pixel Plus";
   src: url("GeistPixelPlus-Italic.otf") format("opentype");
@@ -31,6 +24,8 @@ Download the `.otf` files from `fonts/otf/` and open them to install, or use the
   font-style: italic;
 }
 ```
+
+Set `font-style: italic` wherever you use it, so browsers pick the font instead of slanting another one.
 
 ## Credits
 
@@ -41,4 +36,4 @@ Geist Pixel Plus is an independent derivative. It is not made, endorsed or suppo
 
 ## License
 
-Licensed under the [SIL Open Font License, Version 1.1](OFL.txt), the same license as the upstream Geist fonts. You can use, modify and redistribute it, including commercially, but you can't sell the font files on their own. Any derivative has to stay under the OFL.
+Licensed under the [SIL Open Font License, Version 1.1](OFL.txt), the same license as the upstream Geist fonts. You can use, modify and redistribute it, including commercially, but you can't sell the font file on its own. Any derivative has to stay under the OFL.
